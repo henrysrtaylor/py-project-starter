@@ -11,8 +11,12 @@ A modern Python starter template for new projects and experiments. It includes u
 - `.venv`: The local virtual environment created by `uv sync`. Do not commit it to Git.
 - `uv.lock`: The dependency lock file that records exact package versions. Commit it to Git so development and CI use the same dependencies.
 
+<!---
 ## 📈 Future Roadmap
+-->
+## 💡 Potential Improvements
 
+Ideas for future exploration; not currently planned.
 - Placeholder for template
 
 ## 📂 Project Structure
